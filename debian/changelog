@@ -1,3 +1,11 @@
+truenas-openssl-provider-fips (3.5.9) unstable; urgency=medium
+
+  * Update to the FIPS 140-3 validated OpenSSL 3.5.9 provider module
+    (CMVP certificate #5586)
+  * Verify the SHA-256 of the downloaded source tarball before building
+
+ -- TrueNAS Engineering <dev@truenas.com>  Fri, 04 Dec 2026 12:00:00 +0000
+
 truenas-openssl-provider-fips (3.1.2) unstable; urgency=medium
 
   * Initial release
