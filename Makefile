@@ -1,7 +1,7 @@
 .PHONY: all build clean install binary source
 
 PACKAGE_NAME = truenas-openssl-provider-fips
-VERSION = 3.1.2
+VERSION = 3.5.9
 
 all: build
 

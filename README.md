@@ -4,7 +4,7 @@ This repository contains a Debian package for the FIPS 140-3 validated OpenSSL c
 
 ## Package Information
 - **Package Name**: truenas-openssl-provider-fips
-- **Version**: 3.1.2
+- **Version**: 3.5.9 (FIPS 140-3, CMVP certificate #5586)
 - **Conflicts**: openssl-provider-fips
 
 ## What's Included
@@ -39,7 +39,7 @@ make build
 
 ### Installation
 ```bash
-sudo dpkg -i ../truenas-openssl-provider-fips_3.1.2_*.deb
+sudo dpkg -i ../truenas-openssl-provider-fips_3.5.9_*.deb
 ```
 
 Or using make:
@@ -52,6 +52,6 @@ make install
 - `/usr/lib/ssl/fipsmodule.cnf` - FIPS module configuration
 
 ## Notes
-- The OpenSSL version (3.1.2) is the most recent FIPS validated version
+- The OpenSSL version (3.5.9) is the most recent FIPS validated version (CMVP certificate #5586)
 - DO NOT change the version unless prompted by the security team
 - This package is specifically built for TrueNAS systems
